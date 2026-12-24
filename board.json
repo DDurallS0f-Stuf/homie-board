@@ -1,0 +1,17 @@
+{
+  "boardTitle": "Homie Board",
+  "updatedAt": "2026-12-24T17:21:00Z",
+  "items": [
+    {
+      "tag": "Welcome",
+      "title": "Homie Board Ready",
+      "detail": "Say 'Computer, ask Homie ...' or ask Hal/Homie to pin notes here."
+    }
+  ],
+  "latestReply": {
+    "status": "ready",
+    "question": "",
+    "answer": "Welcome! Ask Homie anything, then say 'Computer, ask Homie what's new' to hear the answer.",
+    "answeredAt": ""
+  }
+}
