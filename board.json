@@ -1,6 +1,6 @@
 {
   "boardTitle": "Homie Board",
-  "updatedAt": "2026-12-24T22:43:31Z",
+  "updatedAt": "2026-12-24T23:44:36Z",
   "items": [
     {
       "tag": "Today",
@@ -10,8 +10,8 @@
   ],
   "latestReply": {
     "status": "done",
-    "question": "for my shopping list",
-    "answer": "Your shopping list has 4 items. 1. Glade air freshener machine. 2. Rubber mat. 3. Coffee. 4. Matches.",
-    "answeredAt": "2026-12-24T20:58:05Z"
+    "question": "homey what time it is",
+    "answer": "It's 5:44 PM Central Time.",
+    "answeredAt": "2026-12-24T23:44:36Z"
   }
 }
