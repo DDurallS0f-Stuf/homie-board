@@ -1,11 +1,11 @@
 {
   "boardTitle": "Homie Board",
-  "updatedAt": "2026-12-24T20:58:05Z",
+  "updatedAt": "2026-12-24T22:43:31Z",
   "items": [
     {
-      "tag": "Welcome",
-      "title": "Homie Board Ready",
-      "detail": "Say 'Computer, ask Homie ...' or ask Hal/Homie to pin notes here."
+      "tag": "Today",
+      "title": "No events scheduled today",
+      "detail": "Jeni/David shared, Appointments, and AMTS are clear for Thu, Dec 24."
     }
   ],
   "latestReply": {
